@@ -1,0 +1,21 @@
+{
+  "status": "design_only",
+  "lengths": [4,8,16,32,64,128],
+  "steps": [100,200,300,400,500],
+  "pilot_seeds": [60001,60002,60003,60004,60005,60006,60007,60008],
+  "primary_seed": 61001,
+  "replication_first_seed": 62001,
+  "sample_salt": "context-v1-sample-20261214",
+  "position_salt": "context-v1-position-20261214",
+  "bootstrap_seed": 63001,
+  "bootstrap_repeats": 20000,
+  "crossed_repeats": 10000,
+  "pilot_n": 5000,
+  "primary_n_bounds": [150000,300000],
+  "replication_n": 30000,
+  "seed_bounds": [30,100],
+  "alpha": 0.05,
+  "primary_contrasts": 3,
+  "margin": 0.005,
+  "target_power": 0.90
+}
